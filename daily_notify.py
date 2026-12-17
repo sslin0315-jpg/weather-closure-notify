@@ -2,8 +2,8 @@ import xml.etree.ElementTree as ET
 import requests
 
 # ================= 使用者設定區 =================
-TELEGRAM_BOT_TOKEN = "你的_BOT_TOKEN"
-TELEGRAM_CHAT_ID = "你的_CHAT_ID"
+TELEGRAM_BOT_TOKEN = "9019009501:AAFHxl8FuGXmlbuXmqYTSMB0avLCjaYLeYU"
+TELEGRAM_CHAT_ID = "8824190005"
 
 # 指定地點（預設台北市區附近，可依需求修改經緯度與名稱）
 LOCATION_NAME = "台北"
